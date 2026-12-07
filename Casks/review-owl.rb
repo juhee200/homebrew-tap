@@ -1,6 +1,6 @@
 cask "review-owl" do
-  version "0.7.0"
-  sha256 "756fd4d9fa2389dd25d5834334af8c1e01f9dd60b1edb559a80e9b22a022eac9"
+  version "0.8.0"
+  sha256 "0fed1e7f9e2a8640f93f55db8aeeb0350c9fcb74eb45e714a6be5c5ff51f5b67"
 
   url "https://github.com/juhee200/review-owl/releases/download/v#{version}/review-owl-#{version}.zip"
   name "리뷰엉이"
