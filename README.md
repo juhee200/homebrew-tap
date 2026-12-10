@@ -6,7 +6,7 @@ Personal Homebrew tap for macOS menu bar apps by [@juhee200](https://github.com/
 
 ### SnowPals
 
-[SnowPals](https://github.com/juhee200/SnowPals) — Falling snow and walking desktop pals on your macOS windows.
+[SnowPals](https://github.com/juhee200/snow-pals) — Falling snow and walking desktop pals on your macOS windows.
 
 ```bash
 brew install --cask juhee200/tap/snowpals

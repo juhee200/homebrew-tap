@@ -2,11 +2,11 @@ cask "snowpals" do
   version "1.6.1"
   sha256 "8826e1943f148c08ce8382f02e8260fcac3f4e0db578a6cf9b531b72cdfaf534"
 
-  url "https://github.com/juhee200/SnowPals/releases/download/v#{version}/SnowPals-#{version}.dmg"
+  url "https://github.com/juhee200/snow-pals/releases/download/v#{version}/SnowPals-#{version}.dmg"
   name "SnowPals"
   name "눈친구"
   desc "Menu bar app with falling snow and walking characters on your windows"
-  homepage "https://github.com/juhee200/SnowPals"
+  homepage "https://github.com/juhee200/snow-pals"
 
   livecheck do
     url :url
