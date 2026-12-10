@@ -1,10 +1,10 @@
 cask "snowpals" do
-  version "1.6.0"
-  sha256 "34e328a2347551e9e5f6aef545a9283f9463e88c741c8cc2b850d35fc49d811d"
+  version "1.6.1"
+  sha256 "8826e1943f148c08ce8382f02e8260fcac3f4e0db578a6cf9b531b72cdfaf534"
 
   url "https://github.com/juhee200/SnowPals/releases/download/v#{version}/SnowPals-#{version}.dmg"
-  name "눈친구"
   name "SnowPals"
+  name "눈친구"
   desc "Menu bar app with falling snow and walking characters on your windows"
   homepage "https://github.com/juhee200/SnowPals"
 
@@ -18,7 +18,7 @@ cask "snowpals" do
   app "SnowPals.app"
 
   postflight_steps do
-    # 개발자 인증서 없이 ad-hoc 서명한 앱이라, Gatekeeper가 실행을 막지 않도록 quarantine 속성을 지운다.
+    # Remove the quarantine attribute because this app is ad-hoc signed without an Apple Developer certificate.
     run "/usr/bin/xattr",
         args: ["-dr", "com.apple.quarantine", "{{appdir}}/SnowPals.app"]
   end
@@ -31,7 +31,7 @@ cask "snowpals" do
   ]
 
   caveats <<~EOS
-    실행하면 메뉴 막대에 아이콘이 나타납니다.
-    메뉴의 '캐릭터 그림 폴더 열기'에 배경이 투명한 PNG를 넣으면 커스텀 캐릭터를 쓸 수 있습니다.
+    SnowPals runs in the menu bar with no Dock icon.
+    Switch themes from the menu bar, or drop transparent PNGs into the custom character folder.
   EOS
 end

@@ -1,25 +1,37 @@
 # juhee200/homebrew-tap
 
-macOS 메뉴바 앱을 Homebrew로 설치하는 tap입니다.
+Personal Homebrew tap for macOS menu bar apps by [@juhee200](https://github.com/juhee200).
 
-## 눈친구 (SnowPals)
+## Casks
 
-[눈친구(SnowPals)](https://github.com/juhee200/SnowPals) — 화면에 눈이 내리고 창 위를 캐릭터가 걸어 다니는 macOS 메뉴바 앱
+### SnowPals
+
+[SnowPals](https://github.com/juhee200/SnowPals) — Falling snow and walking desktop pals on your macOS windows.
 
 ```bash
 brew install --cask juhee200/tap/snowpals
 ```
 
-업데이트는 `brew upgrade --cask snowpals`, 삭제는 `brew uninstall --cask snowpals`입니다. 설정과 커스텀 캐릭터 폴더까지 지우려면 `--zap`을 붙입니다.
+- **Upgrade**: `brew upgrade --cask snowpals`
+- **Uninstall**: `brew uninstall --cask snowpals` (add `--zap` to also remove preferences and custom characters)
 
-## 리뷰엉이 (review-owl)
+### Review Owl
 
-[리뷰엉이(review-owl)](https://github.com/juhee200/review-owl) — 로컬 Claude Code / Codex로 PR을 리뷰하는 macOS 메뉴바 앱
+[Review Owl](https://github.com/juhee200/review-owl) — Menu bar app that reviews your pull requests using local Claude Code or Codex.
 
 ```bash
 brew install --cask juhee200/tap/review-owl
 ```
 
-업데이트는 `brew upgrade --cask review-owl`, 삭제는 `brew uninstall --cask review-owl`입니다. 설정과 기록까지 지우려면 `--zap`을 붙입니다.
+- **Upgrade**: `brew upgrade --cask review-owl`
+- **Uninstall**: `brew uninstall --cask review-owl` (add `--zap` to also remove settings and review history)
 
-v0.5.0까지의 이름은 pr-ai-reviewer입니다. 옮기는 방법은 [리뷰엉이 README 5.4절](https://github.com/juhee200/review-owl#54-v050-이하pr-ai-reviewer에서-옮기기)에 있습니다.
+> Previously named `pr-ai-reviewer` up to v0.5.0. See the [Review Owl README](https://github.com/juhee200/review-owl) for migration notes.
+
+## Homebrew 7+ Trust Note
+
+On Homebrew 7 and later, third-party taps must be trusted once before installing:
+
+```bash
+brew trust juhee200/tap
+```
