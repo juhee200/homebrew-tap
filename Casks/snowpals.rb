@@ -1,6 +1,6 @@
 cask "snowpals" do
-  version "1.6.3"
-  sha256 "74c320532d0171ccfc440c576ed83f19ae43767f707ee216b17ad9aed3113ee3"
+  version "1.7.0"
+  sha256 "0c2154fed9c25b46ec6f40181e3bdf31cf839c281354486bd70570d693722429"
 
   url "https://github.com/juhee200/snow-pals/releases/download/v#{version}/SnowPals-#{version}.dmg"
   name "SnowPals"
